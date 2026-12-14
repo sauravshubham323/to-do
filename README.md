@@ -5,16 +5,11 @@ Express API. Accounts, sessions, tasks and teams are stored as JSON files
 locally, or in Postgres (Neon) when `DATABASE_URL` is set. Every account signs in
 with an email and password and only sees its own tasks.
 
-## Live deployment
+## Deployment
 
-| Piece | URL |
-| --- | --- |
-| Web app + API | <https://todo-react-ruddy-nine.vercel.app> |
-| ML inference service | <https://todo-ml.vercel.app> |
-| Database | Neon Postgres project `billowing-pond-16320028` (table `app_store`) |
+The previous live Vercel deployments and Neon database for this project were removed. The source code remains here and can be redeployed.
 
-Both run as Vercel production deployments. See [DEPLOYMENT.md](DEPLOYMENT.md)
-for how they are wired together and how to redeploy.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for how to wire up Vercel + Neon (or another host) and redeploy the web app and ML service.
 
 ## Product views
 
