@@ -1,0 +1,9 @@
+node_modules
+.git
+.neon
+dist
+*.local
+.env
+ml-service/.hf_token
+ml-service/__pycache__
+ml-service/**/__pycache__

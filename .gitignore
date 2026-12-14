@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.vercel
+server/data/*.json
+server/data/*.tmp
+server/data/*.corrupt-*
+__pycache__
+*.pyc
+ml-service/.hf_token
+.neon
+*.log

@@ -1,0 +1,24 @@
+# Render Blueprint for the ML inference service (free tier).
+#
+# Render reads this file from the root of a Git repository. Deploying requires a
+# Render account and the project pushed to GitHub/GitLab (or use the Render
+# dashboard "New > Web Service" and point it at the repo).
+#
+# After the first deploy, copy the service URL into the web app's .env:
+#   ML_API_BASE_URL=https://<service-name>.onrender.com
+#
+# If you set ML_API_KEY below, copy the same value into ML_API_KEY in .env.
+
+services:
+  - type: web
+    name: task-ml-predictor
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerContext: ./ml-service
+    dockerfilePath: ./ml-service/Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: ML_API_KEY
+        sync: false
